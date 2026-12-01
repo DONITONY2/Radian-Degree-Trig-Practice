@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Radian &amp; Trig Challenge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <p id="live-status" class="sr-only" role="status" aria-live="polite"></p>
+    <section id="screen-home" class="screen">
+      <h1>Radian &amp; Trig Challenge</h1>
+      <p class="subtitle">Master common angles in degrees and radians.</p>
+      <div id="mode-list" class="mode-list" role="group" aria-label="Game modes"></div>
+    </section>
+
+    <section id="screen-game" class="screen" hidden>
+      <header class="game-header">
+        <button id="quit-btn" class="link-btn" type="button">← Home</button>
+        <div class="hud">
+          <span id="hud-mode"></span>
+          <span id="hud-progress"></span>
+          <span id="hud-score"></span>
+          <span id="hud-streak"></span>
+        </div>
+      </header>
+      <p id="prompt" class="prompt" tabindex="-1"></p>
+      <div id="options" class="options" role="group" aria-label="Answer choices"></div>
+      <div id="feedback" class="feedback" hidden>
+        <p id="feedback-text" class="feedback-text"></p>
+        <p id="explanation" class="explanation"></p>
+      </div>
+      <button id="next-btn" class="primary-btn" type="button" hidden>Next</button>
+    </section>
+
+    <section id="screen-results" class="screen" hidden>
+      <h2 id="results-heading" tabindex="-1">Round Complete</h2>
+      <p id="results-mode" class="subtitle"></p>
+      <div class="results-grid">
+        <div><span class="label">Score</span><strong id="result-score"></strong></div>
+        <div><span class="label">Correct</span><strong id="result-correct"></strong></div>
+        <div><span class="label">Best Streak</span><strong id="result-streak"></strong></div>
+      </div>
+      <p id="result-best" class="best-line"></p>
+      <div class="actions">
+        <button id="again-btn" class="primary-btn" type="button">Play Again</button>
+        <button id="home-btn" class="secondary-btn" type="button">Home</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
